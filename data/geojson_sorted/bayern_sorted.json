@@ -6606,7 +6606,7 @@
         "name": "Hersbruck (Stadtkirche)",
         "district": "Dekanat Hersbruck",
         "archive": "Ev.-Luth. Kirche in Bayern",
-        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-hersbruck/hersbruck-stadtkirche"
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-hersbruck/hersbruck"
       }
     },
     {
@@ -7478,6 +7478,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.3498651,
+          50.4899196
+        ]
+      },
+      "properties": {
+        "name": "Ebersdorf (Dek. Kronach - Ludwigsstadt)",
+        "district": "Dekanat Kronach - Ludwigsstadt",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kronach-ludwigsstadt/ebersdorf-dek-kronach-ludwigsstadt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3795491,
+          50.2168813
+        ]
+      },
+      "properties": {
+        "name": "Fischbach (Dek. Kronach - Ludwigsstadt)",
+        "district": "Dekanat Kronach - Ludwigsstadt",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kronach-ludwigsstadt/fischbach-dek-kronach-ludwigsstadt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.307851,
           50.171085
         ]
@@ -7487,6 +7519,54 @@
         "district": "Dekanat Kronach - Ludwigsstadt",
         "archive": "Ev.-Luth. Kirche in Bayern",
         "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kronach-ludwigsstadt/hain"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.52517,
+          50.37437
+        ]
+      },
+      "properties": {
+        "name": "Heinersberg-Nordhalben-Steinwiesen",
+        "district": "Dekanat Kronach - Ludwigsstadt",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kronach-ludwigsstadt/heinersberg-nordhalben-steinwiesen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2814285,
+          50.4718450
+        ]
+      },
+      "properties": {
+        "name": "Kleintettau",
+        "district": "Dekanat Kronach - Ludwigsstadt",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kronach-ludwigsstadt/kleintettau"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3243535,
+          50.2404979
+        ]
+      },
+      "properties": {
+        "name": "Kronach",
+        "district": "Dekanat Kronach - Ludwigsstadt",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kronach-ludwigsstadt/kronach"
       }
     },
     {
@@ -7526,6 +7606,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.3695598,
+          50.5106428
+        ]
+      },
+      "properties": {
+        "name": "Lauenstein",
+        "district": "Dekanat Kronach - Ludwigsstadt",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kronach-ludwigsstadt/lauenstein"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.389501,
           50.484231
         ]
@@ -7535,6 +7631,22 @@
         "district": "Dekanat Kronach - Ludwigsstadt",
         "archive": "Ev.-Luth. Kirche in Bayern",
         "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kronach-ludwigsstadt/ludwigsstadt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3153013,
+          50.3634411
+        ]
+      },
+      "properties": {
+        "name": "Pressig-Rothenkirchen",
+        "district": "Dekanat Kronach - Ludwigsstadt",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kronach-ludwigsstadt/pressig-rothenkirchen"
       }
     },
     {
@@ -7590,6 +7702,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.3697403,
+          50.4391159
+        ]
+      },
+      "properties": {
+        "name": "Steinbach a.Wald",
+        "district": "Dekanat Kronach - Ludwigsstadt",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kronach-ludwigsstadt/steinbach-awald"
+      }
+    },
+     {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2588086,
+          50.4695139
+        ]
+      },
+      "properties": {
+        "name": "Tettau",
+        "district": "Dekanat Kronach - Ludwigsstadt",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kronach-ludwigsstadt/tettau"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.382178,
           50.248486
         ]
@@ -7615,6 +7759,38 @@
         "district": "Dekanat Kronach - Ludwigsstadt",
         "archive": "Ev.-Luth. Kirche in Bayern",
         "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kronach-ludwigsstadt/weissenbrunn-dek-kronach-ludwigsstadt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4649431,
+          50.1170938
+        ]
+      },
+      "properties": {
+        "name": "Blaich",
+        "district": "Dekanat Kulmbach",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/blaich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4146766,
+          50.1106612
+        ]
+      },
+      "properties": {
+        "name": "Burghaig",
+        "district": "Dekanat Kulmbach",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/burghaig"
       }
     },
     {
@@ -7654,6 +7830,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.3350719,
+          50.1438859
+        ]
+      },
+      "properties": {
+        "name": "Gärtenroth",
+        "district": "Dekanat Kulmbach",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/gaerternroth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.59337,
+          50.20429
+        ]
+      },
+      "properties": {
+        "name": "Grafengehaig",
+        "district": "Dekanat Kulmbach",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/grafengehaig"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.564616,
           50.154988
         ]
@@ -7670,6 +7878,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.5686144,
+          50.0274670
+        ]
+      },
+      "properties": {
+        "name": "Harsdorf",
+        "district": "Dekanat Kulmbach",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/harsdorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.386344,
           50.170979
         ]
@@ -7679,6 +7903,22 @@
         "district": "Dekanat Kulmbach",
         "archive": "Ev.-Luth. Kirche in Bayern",
         "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/kirchleus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.435582,
+          50.098257
+        ]
+      },
+      "properties": {
+        "name": "Kulmbach-Kreuzkirche",
+        "district": "Dekanat Kulmbach",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/kulmbach-kreuzkirche"
       }
     },
     {
@@ -7718,6 +7958,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.4567564,
+          50.1546179
+        ]
+      },
+      "properties": {
+        "name": "Lehenthal",
+        "district": "Dekanat Kulmbach",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/lehenthal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.37574,
+          50.09944
+        ]
+      },
+      "properties": {
+        "name": "Mainleus",
+        "district": "Dekanat Kulmbach",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/mainleus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4517523,
+          50.0892744
+        ]
+      },
+      "properties": {
+        "name": "Mangersreuth",
+        "district": "Dekanat Kulmbach",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/mangersreuth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.413609,
           50.091103
         ]
@@ -7727,6 +8015,22 @@
         "district": "Dekanat Kulmbach",
         "archive": "Ev.-Luth. Kirche in Bayern",
         "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/melkendorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5848641,
+          50.0943381
+        ]
+      },
+      "properties": {
+        "name": "Neuenmarkt",
+        "district": "Dekanat Kulmbach",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/neuenmarkt"
       }
     },
     {
@@ -7839,6 +8143,22 @@
         "district": "Dekanat Kulmbach",
         "archive": "Ev.-Luth. Kirche in Bayern",
         "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/wirsberg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4466434,
+          50.1179400
+        ]
+      },
+      "properties": {
+        "name": "Ziegelhütten",
+        "district": "Dekanat Kulmbach",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-kulmbach/ziegelhuetten"
       }
     },
     {
@@ -14607,6 +14927,22 @@
         "district": "Dekanat Thurnau",
         "archive": "Ev.-Luth. Kirche in Bayern",
         "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-thurnau/hutschdorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.34969,
+          50.03520
+        ]
+      },
+      "properties": {
+        "name": "Kasendorf",
+        "district": "Dekanat Thurnau",
+        "archive": "Ev.-Luth. Kirche in Bayern",
+        "path": "/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-thurnau/kasendorf"
       }
     },
     {
