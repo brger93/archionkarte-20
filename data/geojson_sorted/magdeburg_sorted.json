@@ -24758,6 +24758,1332 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.444135,
+          51.253878
+        ]
+      },
+      "properties": {
+        "name": "Allerstedt (St. Stephanus)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/allerstedt-st-stephanus",
+        "gov": "object_161344"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.234144,
+          51.225956
+        ]
+      },
+      "properties": {
+        "name": "Altenbeichlingen (St. Bonifacius)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/altenbeichlingen-st-bonifacius",
+        "gov": "object_161425"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.291200,
+          51.365100
+        ]
+      },
+      "properties": {
+        "name": "Artern (Garnison)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/artern-garnison",
+        "gov": "ARTER1JO51PI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.289700,
+          51.365400
+        ]
+      },
+      "properties": {
+        "name": "Artern (St. Marien)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/artern-st-marien",
+        "gov": "object_161341"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.294994,
+          51.363580
+        ]
+      },
+      "properties": {
+        "name": "Artern (St. Marien und St. Viti)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/artern-st-marien-und-st-viti",
+        "gov": "ARTER1JO51PI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.357700,
+          51.198500
+        ]
+      },
+      "properties": {
+        "name": "Bachra (St. Dionysius)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/bachra-st-dionysius",
+        "gov": "object_161415"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.284639,
+          51.199286
+        ]
+      },
+      "properties": {
+        "name": "Backleben (St. Severin)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/backleben-st-severin",
+        "gov": "BACBE2JO51PE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.260900,
+          51.204300
+        ]
+      },
+      "properties": {
+        "name": "Battgendorf",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/battgendorf",
+        "gov": "object_161421"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.255700,
+          51.230500
+        ]
+      },
+      "properties": {
+        "name": "Beichlingen (St. Aegidien)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/beichlingen-st-aegidien",
+        "gov": "object_161423"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.068900,
+          51.281400
+        ]
+      },
+      "properties": {
+        "name": "Bilzingsleben (St. Wigberti)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/bilzingsleben-st-wigberti",
+        "gov": "object_161288"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.404100,
+          51.302900
+        ]
+      },
+      "properties": {
+        "name": "Bottendorf",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/bottendorf",
+        "gov": "object_161345"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2339,
+          51.337
+        ]
+      },
+      "properties": {
+        "name": "Bretleben (St. Johannes)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/bretleben-st-johannes",
+        "gov": "object_161284"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1564,
+          51.2479
+        ]
+      },
+      "properties": {
+        "name": "Büchel (St. Ulrich)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/buechel-st-ulrich",
+        "gov": "object_161289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2953,
+          51.2277
+        ]
+      },
+      "properties": {
+        "name": "Burgwenden (St. Laurentius)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/burgwenden-st-laurentius",
+        "gov": "object_161424"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1991,
+          51.2046
+        ]
+      },
+      "properties": {
+        "name": "Dermsdorf (St. Johannis)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/dermsdorf-st-johannis",
+        "gov": "object_161420"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3771,
+          51.2968
+        ]
+      },
+      "properties": {
+        "name": "Donndorf (St. Peter-Paul)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/donndorf-st-peter-paul",
+        "gov": "object_161340"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1746,
+          51.2612
+        ]
+      },
+      "properties": {
+        "name": "Etzleben (St. Laurentius)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/etzleben-st-laurentius",
+        "gov": "object_161287"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1885,
+          51.1624
+        ]
+      },
+      "properties": {
+        "name": "Frohndorf (St. Anna)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/frohndorf-st-anna",
+        "gov": "object_161426"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0391,
+          51.2596
+        ]
+      },
+      "properties": {
+        "name": "Frömmstedt (St. Johannes der Täufer)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/froemmstedt-st-johannes-der-taeufer",
+        "gov": "object_160172"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9337,
+          51.192
+        ]
+      },
+      "properties": {
+        "name": "Gangloffsömmern",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/gangloffsoemmern",
+        "gov": "object_160152"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3862,
+          51.2615
+        ]
+      },
+      "properties": {
+        "name": "Garnbach",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/garnbach",
+        "gov": "GARLAIJO51QG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3237,
+          51.3212
+        ]
+      },
+      "properties": {
+        "name": "Gehofen (St. Johannes Baptistae)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/gehofen-st-johannes-baptistae",
+        "gov": "object_161342"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1805,
+          51.2794
+        ]
+      },
+      "properties": {
+        "name": "Gorsleben (St. Bonifacius)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/gorsleben-st-bonifacius",
+        "gov": "object_161282"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1299,
+          51.2291
+        ]
+      },
+      "properties": {
+        "name": "Griefstedt (St. Michaelis)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/griefstedt-st-michaelis",
+        "gov": "object_161286"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2943,
+          51.2114
+        ]
+      },
+      "properties": {
+        "name": "Großmonra (St. Peter und Paul)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/grossmonra-st-peter-und-paul",
+        "gov": "object_161419"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9715,
+          51.2317
+        ]
+      },
+      "properties": {
+        "name": "Grüningen (St. Petri)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/grueningen-st-petri",
+        "gov": "object_160174"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0848,
+          51.2233
+        ]
+      },
+      "properties": {
+        "name": "Günstedt (St. Petri-Pauli)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/guenstedt-st-petri-pauli",
+        "gov": "object_160171"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.234,
+          51.2713
+        ]
+      },
+      "properties": {
+        "name": "Harras",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/harras",
+        "gov": "object_161281"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2776,
+          51.2641
+        ]
+      },
+      "properties": {
+        "name": "Hauteroda (St. Maria)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/hauteroda-st-mariae",
+        "gov": "object_161283"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2159,
+          51.3029
+        ]
+      },
+      "properties": {
+        "name": "Heldrungen (St. Wigbert)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/heldrungen-st-wigberti",
+        "gov": "object_161280"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2271,
+          51.2558
+        ]
+      },
+      "properties": {
+        "name": "Hemleben (St. Ulrich)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/hemleben-st-ulrich",
+        "gov": "object_161285"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9667,
+          51.1422
+        ]
+      },
+      "properties": {
+        "name": "Henschleben",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/henschleben",
+        "gov": "object_160163"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.024670,
+          51.224959
+        ]
+      },
+      "properties": {
+        "name": "Herrnschwende (St. Martini)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/herrnschwende-st-martini",
+        "gov": "HERND1JO51MF"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1303,
+          51.2705
+        ]
+      },
+      "properties": {
+        "name": "Kannawurf (St. Peter und Paul)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/kannawurf-st-peter-und-paul",
+        "gov": "object_161279"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0909,
+          51.2607
+        ]
+      },
+      "properties": {
+        "name": "Kindelbrück (St. Ulrich)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/kindelbrueck-st-ulrich",
+        "gov": "object_160167"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2485,
+          51.1892
+        ]
+      },
+      "properties": {
+        "name": "Kölleda (Militärgemeinde)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/koelleda-militaergemeinde",
+        "gov": "KOLEDAJO51OE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2484,
+          51.1895
+        ]
+      },
+      "properties": {
+        "name": "Kölleda (St. Wipperti und St. Johannes)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/koelleda-st-wigberti-und-st-johannes",
+        "gov": "object_161418"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3625,
+          51.2776
+        ]
+      },
+      "properties": {
+        "name": "Langenroda (St. Georgii)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/langenroda-st-georgii",
+        "gov": "object_161343"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1516,
+          51.2012
+        ]
+      },
+      "properties": {
+        "name": "Leubingen (St. Petri)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/leubingen-st-petrus",
+        "gov": "object_161427"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0445,
+          51.2232
+        ]
+      },
+      "properties": {
+        "name": "Nausiß (St. Marien)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/nausiss-st-marien",
+        "gov": "object_160162"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3373,
+          51.3144
+        ]
+      },
+      "properties": {
+        "name": "Nausitz im Tal (St. Johannes)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/nausitz-im-tal-st-johannes",
+        "gov": "object_161335"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9649,
+          51.2478
+        ]
+      },
+      "properties": {
+        "name": "Niedertopfstedt",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/niedertopfstedt",
+        "gov": "object_160159"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.361774,
+          51.373354
+        ]
+      },
+      "properties": {
+        "name": "Nikolausrieth (St. Nikolaus)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/nikolausrieth-st-nikolaus",
+        "gov": "NIKAUSJO51QI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.016,
+          51.2902
+        ]
+      },
+      "properties": {
+        "name": "Oberbösa (St. Peter und Paul)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/oberboesa-st-peter-und-paul",
+        "gov": "object_160158"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2418,
+          51.279
+        ]
+      },
+      "properties": {
+        "name": "Oberheldrungen (St. Bonifacius)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/oberheldrungen-st-bonifacius",
+        "gov": "object_161277"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9508,
+          51.2502
+        ]
+      },
+      "properties": {
+        "name": "Obertopfstedt (St. Fabiani et Sebastiani)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/obertopfstedt-st-fabiani-et-sebastiani",
+        "gov": "object_160153"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3311,
+          51.1988
+        ]
+      },
+      "properties": {
+        "name": "Ostramondra",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/ostramondra",
+        "gov": "object_161412"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9998,
+          51.2138
+        ]
+      },
+      "properties": {
+        "name": "Ottenhausen (St. Kiliani)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/ottenhausen-st-kiliani",
+        "gov": "object_158661"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2685,
+          51.3373
+        ]
+      },
+      "properties": {
+        "name": "Reinsdorf (St. Peter und Paul)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/reinsdorf-st-peter-und-paul",
+        "gov": "object_161339"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3199,
+          51.1995
+        ]
+      },
+      "properties": {
+        "name": "Rettgenstedt (St. Bonifacius)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/rettgenstedt-st-bonifacius",
+        "gov": "object_161413"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.117,
+          51.239
+        ]
+      },
+      "properties": {
+        "name": "Riethgen (St. Trinitatis)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/riethgen-st-trinitatis",
+        "gov": "object_160155"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3265,
+          51.3454
+        ]
+      },
+      "properties": {
+        "name": "Ritteburg (St. Jacobi)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/ritteburg-st-jacobi",
+        "gov": "object_161332"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1561,
+          51.1405
+        ]
+      },
+      "properties": {
+        "name": "Rohrborn (St. Michaelis)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/rohrborn-st-michaelis",
+        "gov": "object_161064"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4281,
+          51.2954
+        ]
+      },
+      "properties": {
+        "name": "Roßleben (Kloster)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/rossleben-kloster",
+        "gov": "object_161334"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4307,
+          51.2959
+        ]
+      },
+      "properties": {
+        "name": "Roßleben (St. Andreas)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/rossleben-st-andreas",
+        "gov": "object_161330"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1611,
+          51.2888
+        ]
+      },
+      "properties": {
+        "name": "Sachsenburg (St. Juliana)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/sachsenburg-st-juliana",
+        "gov": "object_161278"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3885,
+          51.1937
+        ]
+      },
+      "properties": {
+        "name": "Schafau (St. Martin)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/schafau-johannes-evangelist",
+        "gov": "SCHTINJO51QE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0837,
+          51.1404
+        ]
+      },
+      "properties": {
+        "name": "Schallenburg (St. Cyriakus)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/schallenburg-st-cyriacii",
+        "gov": "object_161059"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.121291,
+          51.201872
+        ]
+      },
+      "properties": {
+        "name": "Scherndorf (St. Salvator)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/scherndorf-st-salvator",
+        "gov": "SCHORFJO51NE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.966365,
+          51.190503
+        ]
+      },
+      "properties": {
+        "name": "Schilfa",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/schilfa",
+        "gov": "SCHLFAJO51LE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2035,
+          51.2335
+        ]
+      },
+      "properties": {
+        "name": "Schillingstedt",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/schillingstedt",
+        "gov": "object_161417"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3659,
+          51.3237
+        ]
+      },
+      "properties": {
+        "name": "Schönewerda (St. Johannes)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/schoenewerda-st-johannes",
+        "gov": "object_161336"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2658,
+          51.3628
+        ]
+      },
+      "properties": {
+        "name": "Schönfeld (St. Kilian)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/schoenfeld-st-kilian",
+        "gov": "object_161331"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.114,
+          51.1987
+        ]
+      },
+      "properties": {
+        "name": "Schönstedt",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/schoenstedt",
+        "gov": "object_404166"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9208,
+          51.156
+        ]
+      },
+      "properties": {
+        "name": "Schwerstedt",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/schwerstedt",
+        "gov": "object_160156"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1167,
+          51.1618
+        ]
+      },
+      "properties": {
+        "name": "Sömmerda (St. Bonifacii)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/soemmerda-st-bonifacii",
+        "gov": "object_161072"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9868,
+          51.0264
+        ]
+      },
+      "properties": {
+        "name": "Sömmerda (St. Petri und Pauli)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/soemmerda-st-petri-und-pauli",
+        "gov": "object_161068"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1801,
+          51.1873
+        ]
+      },
+      "properties": {
+        "name": "Stödten (Unserer Lieben Frauen)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/stoedten-unserer-lieben-frauen",
+        "gov": "object_161414"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9931,
+          51.1625
+        ]
+      },
+      "properties": {
+        "name": "Straußfurt (St. Petri)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/straussfurt-st-petri",
+        "gov": "object_160154"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0741,
+          51.1587
+        ]
+      },
+      "properties": {
+        "name": "Tunzenhausen (St. Petri und Pauli)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/tunzenhausen-st-petri-und-pauli",
+        "gov": "object_160161"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9891,
+          51.1504
+        ]
+      },
+      "properties": {
+        "name": "Vehra",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/vehra",
+        "gov": "VEHHR1JO51LD"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3088,
+          51.3928
+        ]
+      },
+      "properties": {
+        "name": "Voigtstedt (St. Marien)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/voigtstedt-st-marien",
+        "gov": "object_161333"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1207,
+          51.2211
+        ]
+      },
+      "properties": {
+        "name": "Waltersdorf (St. Salvator)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/waltersdorf-st-salvator",
+        "gov": "object_160151"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0672,
+          51.2009
+        ]
+      },
+      "properties": {
+        "name": "Weißensee (St. Petri und Pauli)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/weissensee-st-petri-und-pauli",
+        "gov": "object_160165"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4665,
+          51.2779
+        ]
+      },
+      "properties": {
+        "name": "Wendelstein",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/wendelstein",
+        "gov": "WENEINJO51RG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1368,
+          51.1789
+        ]
+      },
+      "properties": {
+        "name": "Wenigensömmern (St. Nicolai)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/wenigensoemmern-st-nicolai",
+        "gov": "object_160157"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4127,
+          51.2652
+        ]
+      },
+      "properties": {
+        "name": "Wiehe (St. Bartholomäus)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/wiehe-st-bartholomaeus",
+        "gov": "object_161338"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0383,
+          51.1544
+        ]
+      },
+      "properties": {
+        "name": "Wundersleben (St. Bonifacii)",
+        "district": "Kirchenkreis Sömmerda",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-soemmerda/wundersleben-st-bonifacii",
+        "gov": "object_160160"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.492235,
           52.880829
         ]
