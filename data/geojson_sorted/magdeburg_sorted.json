@@ -18406,6 +18406,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.549178,
+          51.093716
+        ]
+      },
+      "properties": {
+        "name": "Alterstedt",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/alterstedt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.449172,
+          51.235219
+        ]
+      },
+      "properties": {
+        "name": "Ammern (St. Viti)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/ammern-st-viti"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.646666666667,
           51.108055555556
         ]
@@ -18491,10 +18523,10 @@
         ]
       },
       "properties": {
-        "name": "Bothenheiligen (St. Christinae)",
+        "name": "Bothenheilingen (St. Christinae)",
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
-        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/bothenheiligen-st-christinae"
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/bothenheilingen-st-christinae"
       }
     },
     {
@@ -18518,6 +18550,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.449394,
+          51.264859
+        ]
+      },
+      "properties": {
+        "name": "Dachrieden (St. Nicolai)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/dachrieden-st-nicolai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.284368,
+          51.312425
+        ]
+      },
+      "properties": {
+        "name": "Dingelstädt (St. Johannes)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/dingelstaedt-st-johannes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.3673046239525,
           51.2378582201219
         ]
@@ -18527,6 +18591,38 @@
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
         "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/doerna"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.327361,
+          51.210656
+        ]
+      },
+      "properties": {
+        "name": "Eigenrieden (St. Ulrich)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/eigenrieden-st-ulrich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.446469,
+          51.290701
+        ]
+      },
+      "properties": {
+        "name": "Eigenrode (St. Johannis)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/eigenrode-st-johannis"
       }
     },
     {
@@ -18550,6 +18646,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.441731,
+          51.191236
+        ]
+      },
+      "properties": {
+        "name": "Felchta (St. Petri Margarethen",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/felchta-st-petri-margarethen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.478216,
           51.126776
         ]
@@ -18559,6 +18671,38 @@
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
         "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/flarchheim-st-andreas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.007797,
+          51.320880
+        ]
+      },
+      "properties": {
+        "name": "Fretterode (Peter und Paul)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/fretterode-peter-und-paul"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.494527,
+          51.213122
+        ]
+      },
+      "properties": {
+        "name": "Görmar (St. Martini)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/goermar-st-martini"
       }
     },
     {
@@ -18630,6 +18774,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.536523,
+          51.228212
+        ]
+      },
+      "properties": {
+        "name": "Großgrabe",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/grossgrabe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.143802,
+          51.226649
+        ]
+      },
+      "properties": {
+        "name": "Großtöpfer",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/grosstoepfer"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.769097,
+          51.160052
+        ]
+      },
+      "properties": {
+        "name": "Großurleben (St. Petri)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/grossurleben-st-petri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.783055555556,
           51.116666666667
         ]
@@ -18678,15 +18870,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.490401713,
-          51.21236320
+          10.818441,
+          51.191448
         ]
       },
       "properties": {
-        "name": "Görmar (St. Martini)",
+        "name": "Haussömmern (St. Ambrosius)",
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
-        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/goermar-st-martini"
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/haussoemmern-st-ambrosius"
       }
     },
     {
@@ -18726,6 +18918,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.513722,
+          51.137225
+        ]
+      },
+      "properties": {
+        "name": "Heroldishausen (St. Crucis)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/heroldishausen-st-crucis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.3865086207356,
           51.2373781568598
         ]
@@ -18735,6 +18943,38 @@
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
         "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/hollenbach-st-maria-magdalena"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.503146,
+          51.181645
+        ]
+      },
+      "properties": {
+        "name": "Höngeda (Cyriakus)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/hoengeda-cyriakus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.819161,
+          51.212270
+        ]
+      },
+      "properties": {
+        "name": "Hornsömmern (Beatae Mariae Virginis)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/hornsoemmern-beatae-mariae-virginis"
       }
     },
     {
@@ -18763,10 +19003,58 @@
         ]
       },
       "properties": {
-        "name": "Isserheiligen (St. Johannes)",
+        "name": "Isserheilingen (St. Johannes)",
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
-        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/isserheiligen-st-johannes"
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/isserheilingen-st-johannes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.481968,
+          51.273382
+        ]
+      },
+      "properties": {
+        "name": "Kaisershagen",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/kaisershagen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.398639,
+          51.454638
+        ]
+      },
+      "properties": {
+        "name": "Kaltohmfeld",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/kaltohmfeld"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.428203,
+          51.122907
+        ]
+      },
+      "properties": {
+        "name": "Kammerforst (St. Andreas)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/kammerforst-st-andreas"
       }
     },
     {
@@ -18779,10 +19067,26 @@
         ]
       },
       "properties": {
-        "name": "Kirchheiligen (St.Bonifatius, Wipertii)",
+        "name": "Kirchheilingen (St.Bonifatius, Wipertii)",
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
-        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/kirchheiligen-stbonifatius-wipertii"
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/kirchheilingen-stbonifatius-wipertii"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.358288,
+          51.444122
+        ]
+      },
+      "properties": {
+        "name": "Kirchohmfeld",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/kirchohmfeld"
       }
     },
     {
@@ -18799,6 +19103,38 @@
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
         "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/kleinballhausen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.543663,
+          51.225858
+        ]
+      },
+      "properties": {
+        "name": "Kleingrabe (Trinitatis)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/kleingrabe-trinitatis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.769737,
+          51.155218
+        ]
+      },
+      "properties": {
+        "name": "Kleinurleben (Beatae Mariae Virginis)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/kleinurleben-beatae-mariae-virginis"
       }
     },
     {
@@ -18870,6 +19206,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.418665,
+          51.150681
+        ]
+      },
+      "properties": {
+        "name": "Langula (St. Georgii)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/langula-st-georgii"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.3911,
           51.2547
         ]
@@ -18886,6 +19238,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.949237,
+          51.314629
+        ]
+      },
+      "properties": {
+        "name": "Lindewerra",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/lindewerra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.893512,
+          51.188971
+        ]
+      },
+      "properties": {
+        "name": "Lützensömmern",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/luetzensoemmern"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.766666666667,
           52.783333333333
         ]
@@ -18895,6 +19279,22 @@
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
         "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/merxleben"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.809865,
+          51.207476
+        ]
+      },
+      "properties": {
+        "name": "Mittelsömmern (St. Cyriakus, St. Laurentius",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/mittelsoemmern-st-cyriakus-st-laurentius"
       }
     },
     {
@@ -19051,10 +19451,42 @@
         ]
       },
       "properties": {
-        "name": "Mühlhausen (St. Petri)",
+        "name": "Mühlhausen (St. Petri-Margarethen)",
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
-        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/muehlhausen-st-petri"
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/muehlhausen-st-petri-margarethen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.507331,
+          51.121545
+        ]
+      },
+      "properties": {
+        "name": "Mülverstedt (St. Martini)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/muelverstedt-st-martini"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.707060,
+          51.110655
+        ]
+      },
+      "properties": {
+        "name": "Nägelstedt (St. Georg und St. Michael)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/naegelstedt-st-georg-und-st-michael"
       }
     },
     {
@@ -19067,10 +19499,10 @@
         ]
       },
       "properties": {
-        "name": "Neunheiligen (St. Peter und Paul)",
+        "name": "Neunheilingen (St. Peter und Paul)",
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
-        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/neunheiligen-st-peter-und-paul"
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/neunheilingen-st-peter-und-paul"
       }
     },
     {
@@ -19078,15 +19510,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.709295,
-          51.109878
+          10.452224,
+          51.159762
         ]
       },
       "properties": {
-        "name": "Nägelstedt (St. Georg und St. Michael)",
+        "name": "Niederdorla",
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
-        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/naegelstedt-st-georg-und-st-michael"
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/niederdorla"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.419755,
+          51.164048
+        ]
+      },
+      "properties": {
+        "name": "Oberdorla (St. Petri und Pauli)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/oberdorla-st-petri-und-pauli"
       }
     },
     {
@@ -19126,6 +19574,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.467772,
+          51.251794
+        ]
+      },
+      "properties": {
+        "name": "Reiser (St. Martini)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/reiser-st-martini"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.445349,
+          51.347734
+        ]
+      },
+      "properties": {
+        "name": "Rüdigershagen (St. Petri)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/ruedigershagen-st-petri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.5280034,
           51.264087615
         ]
@@ -19158,6 +19638,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.577422,
+          51.123006
+        ]
+      },
+      "properties": {
+        "name": "Schönstedt (Beatae Mariae Virginis)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/schoenstedt-beatae-mariae-virginis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.577688,
+          51.122830
+        ]
+      },
+      "properties": {
+        "name": "Schönstedt (St. Martini)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/schoenstedt-st-martini"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.5142728456708,
           51.165371289761
         ]
@@ -19167,6 +19679,22 @@
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
         "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/seebach-st-johannis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.030162,
+          51.280239
+        ]
+      },
+      "properties": {
+        "name": "Sickenberg",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/sickenberg"
       }
     },
     {
@@ -19190,6 +19718,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.718640,
+          51.157343
+        ]
+      },
+      "properties": {
+        "name": "Sundhausen (St. Bonifcacius, Mariae Virgin)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/sundhausen-st-bonifcacius-mariae-virgin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.309098,
+          51.468717
+        ]
+      },
+      "properties": {
+        "name": "Tastungen",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/tastungen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.637149,
           51.138847
         ]
@@ -19206,6 +19766,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.752869,
+          51.165434
+        ]
+      },
+      "properties": {
+        "name": "Tottleben (St. Anna)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/tottleben-st-anna"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.236657,
+          51.137890
+        ]
+      },
+      "properties": {
+        "name": "Treffurt (St. Bonifacius)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/treffurt-st-bonifacius"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.62661080,
           51.10028758
         ]
@@ -19215,6 +19807,182 @@
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
         "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/ufhoven"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.034038,
+          51.307509
+        ]
+      },
+      "properties": {
+        "name": "Vatterode",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/vatterode"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.977279,
+          51.293422
+        ]
+      },
+      "properties": {
+        "name": "Wahlhausen",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/wahlhausen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.575793,
+          51.098811
+        ]
+      },
+      "properties": {
+        "name": "Waldstedt (St. Julianae)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/waldstedt-st-julianae"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.514751,
+          51.109088
+        ]
+      },
+      "properties": {
+        "name": "Weberstedt (St. Ulrici)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/weberstedt-st-ulrici"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.310834,
+          51.482265
+        ]
+      },
+      "properties": {
+        "name": "Wehnde",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/wehnde"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.065435,
+          51.294534
+        ]
+      },
+      "properties": {
+        "name": "Weidenbach",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/weidenbach"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.512256,
+          51.272038
+        ]
+      },
+      "properties": {
+        "name": "Windeberg",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/windeberg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.334635,
+          51.444818
+        ]
+      },
+      "properties": {
+        "name": "Wintzingerode",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/wintzingerode"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.359606,
+          51.422929
+        ]
+      },
+      "properties": {
+        "name": "Worbis (St. Peter und Paul)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/worbis-st-peter-und-paul"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.486705,
+          51.334870
+        ]
+      },
+      "properties": {
+        "name": "Zaunröden",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/zaunroeden"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.574877,
+          51.085532
+        ]
+      },
+      "properties": {
+        "name": "Zimmern (St. Martini)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/zimmern-st-martini"
       }
     },
     {
