@@ -1,6 +1,11 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## [6.2.0] - 2026-12-22
+### Added
+* *sachen_sorted* was extended by
+ *Kirchenbezirk Leipzig*
+
 ## [6.1.0] - 2026-12-12
 ### Added
 * *magdeburg_sorted.json* was extended by *Kirchenkreis Sömmerda*

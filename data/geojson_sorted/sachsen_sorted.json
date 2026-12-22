@@ -1988,6 +1988,1158 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.4833465,
+          51.3231523
+        ]
+      },
+      "properties": {
+        "name": "Baalsdorf",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/baalsdorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.30000,
+          51.25000
+        ]
+      },
+      "properties": {
+        "name": "Bösdorf",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/boesdorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4422291,
+          51.3827891
+        ]
+      },
+      "properties": {
+        "name": "Cleuden, St. Thekla",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/cleuden-st-thekla"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.37202,
+          51.30328
+        ]
+      },
+      "properties": {
+        "name": "Connewitz",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/connewitz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.40000,
+          51.25000
+        ]
+      },
+      "properties": {
+        "name": "Cröbern",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/croebern"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52746,
+          51.38461
+        ]
+      },
+      "properties": {
+        "name": "Dewitz",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/dewitz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4800483,
+          51.3375344
+        ]
+      },
+      "properties": {
+        "name": "Engelsdorf",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/engelsdorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.38722,
+          51.36675
+        ]
+      },
+      "properties": {
+        "name": "Eutritzsch",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/eutritzsch"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.29497,
+          51.23046
+        ]
+      },
+      "properties": {
+        "name": "Eythra",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/eythra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2335024,
+          51.3386305
+        ]
+      },
+      "properties": {
+        "name": "Frankenheim",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/frankenheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3571872,
+          51.2807008
+        ]
+      },
+      "properties": {
+        "name": "Gautzsch",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/gautzsch"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4215980,
+          51.4216352
+        ]
+      },
+      "properties": {
+        "name": "Göbschelwitz",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/goebschelwitz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3766732,
+          51.3670600
+        ]
+      },
+      "properties": {
+        "name": "Gohlis",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/gohlis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4798879,
+          51.4253979
+        ]
+      },
+      "properties": {
+        "name": "Gottscheina",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/gottscheina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.38579,
+          51.23764
+        ]
+      },
+      "properties": {
+        "name": "Großdeuben",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/grossdeuben"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2108452,
+          51.3534279
+        ]
+      },
+      "properties": {
+        "name": "Großdölzig",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/grossdoelzig"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2557655,
+          51.3253597
+        ]
+      },
+      "properties": {
+        "name": "Großmiltitz",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/grossmiltitz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3781408,
+          51.2604327
+        ]
+      },
+      "properties": {
+        "name": "Großstädteln",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/grossstaedteln"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3285848,
+          51.3002467
+        ]
+      },
+      "properties": {
+        "name": "Großzschocher",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/grosszschocher"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4444207,
+          51.2570441
+        ]
+      },
+      "properties": {
+        "name": "Güldengossa",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/gueldengossa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2703442,
+          51.3621668
+        ]
+      },
+      "properties": {
+        "name": "Gundorf",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/gundorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2667679,
+          51.3847059
+        ]
+      },
+      "properties": {
+        "name": "Hänichen",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/haenichen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5269485,
+          51.3238606
+        ]
+      },
+      "properties": {
+        "name": "Hirschfeld",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/hirschfeld"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4451277,
+          51.4199748
+        ]
+      },
+      "properties": {
+        "name": "Hohenheida",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/hohenheida"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46674,
+          51.31135
+        ]
+      },
+      "properties": {
+        "name": "Holzhausen",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/holzhausen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.31979,
+          51.31568
+        ]
+      },
+      "properties": {
+        "name": "Kleinzschocher",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/kleinzschocher"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3144281,
+          51.2733544
+        ]
+      },
+      "properties": {
+        "name": "Knauthain",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/knauthain"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2702125,
+          51.2542590
+        ]
+      },
+      "properties": {
+        "name": "Knautnaundorf",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/knautnaundorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2588088,
+          51.3044972
+        ]
+      },
+      "properties": {
+        "name": "Lausen",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/lausen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.37129,
+          51.33962
+        ]
+      },
+      "properties": {
+        "name": "Leipzig, Deutsch-Katholische Gemeinde",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/leipzig-deutsch-katholische-gemeinde"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.384204,
+          51.330565
+        ]
+      },
+      "properties": {
+        "name": "Leipzig, St. Jacob (Stadtkrankenhaus)",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/leipzig-st-jacob-stadtkrankenhaus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.69771,
+          51.29214
+        ]
+      },
+      "properties": {
+        "name": "Leipzig, St. Johannis",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/leipzig-st-jogannis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.449610,
+          51.153813
+        ]
+      },
+      "properties": {
+        "name": "Leipzig, St. Nicolai",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/leipzig-st-nicolai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.372598,
+          51.339337
+        ]
+      },
+      "properties": {
+        "name": "Leipzig, St. Thomas",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/leipzig-st-thomas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3156783,
+          51.3486106
+        ]
+      },
+      "properties": {
+        "name": "Leutzsch",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/leutzsch"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4639511,
+          51.2826373
+        ]
+      },
+      "properties": {
+        "name": "Liebertwolkwitz",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/liebertwolkwitz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.32875,
+          51.33285
+        ]
+      },
+      "properties": {
+        "name": "Lindenau",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/lindenau"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2463737,
+          51.3352927
+        ]
+      },
+      "properties": {
+        "name": "Lindennaundorf",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/lindennaundorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3347500,
+          51.3921210
+        ]
+      },
+      "properties": {
+        "name": "Lindenthal",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/lindenthal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.39559,
+          51.29940
+        ]
+      },
+      "properties": {
+        "name": "Lößnig",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/loessnig"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2807401,
+          51.3832549
+        ]
+      },
+      "properties": {
+        "name": "Lützschena",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/luetzschena"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.43490,
+          51.23630
+        ]
+      },
+      "properties": {
+        "name": "Magdeborn",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/magdeborn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.36906,
+          51.27550
+        ]
+      },
+      "properties": {
+        "name": "Markkleeberg",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/markkleeberg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.22020,
+          51.30146
+        ]
+      },
+      "properties": {
+        "name": "Markranstädt",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/markranstaedt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4129186,
+          51.3750491
+        ]
+      },
+      "properties": {
+        "name": "Mockau",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/mockau"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5343394,
+          51.3603559
+        ]
+      },
+      "properties": {
+        "name": "Panitzsch",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/panitzsch"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4685167,
+          51.3523669
+        ]
+      },
+      "properties": {
+        "name": "Paunsdorf",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/paunsdorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.455374,
+          51.391832
+        ]
+      },
+      "properties": {
+        "name": "Plaußig, St. Martin",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/plaussig-st-martin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.8316697,
+          51.1523497
+        ]
+      },
+      "properties": {
+        "name": "Podelwitz",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/podelwitz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4511997,
+          51.3859213
+        ]
+      },
+      "properties": {
+        "name": "Portitz",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/portitz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2042236,
+          51.3310402
+        ]
+      },
+      "properties": {
+        "name": "Priesteblich",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/priesteblich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4272991,
+          51.3063222
+        ]
+      },
+      "properties": {
+        "name": "Probstheida",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/probstheida"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2060789,
+          51.2905371
+        ]
+      },
+      "properties": {
+        "name": "Quesitz",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/quesitz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2776732,
+          51.2727213
+        ]
+      },
+      "properties": {
+        "name": "Rehbach",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/rehbach"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.41667,
+          51.21667
+        ]
+      },
+      "properties": {
+        "name": "Rüben",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/rueben"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2552906,
+          51.3438709
+        ]
+      },
+      "properties": {
+        "name": "Rückmarsdorf",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/rueckmarsdorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2808692,
+          51.3236017
+        ]
+      },
+      "properties": {
+        "name": "Schönau (b. Leipzig)",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/schoenau-b-leipzig"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4081396,
+          51.3596564
+        ]
+      },
+      "properties": {
+        "name": "Schönefeld",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/schoenefeld"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4798486,
+          51.3955372
+        ]
+      },
+      "properties": {
+        "name": "Seegeritz, St. Catharinen",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/seegeritz-st-catharinen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.41481,
+          51.40542
+        ]
+      },
+      "properties": {
+        "name": "Seehausen",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/seehausen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4896730,
+          51.3476629
+        ]
+      },
+      "properties": {
+        "name": "Sommerfeld",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/sommerfeld"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47223,
+          51.24712
+        ]
+      },
+      "properties": {
+        "name": "Störmthal",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/stoermthal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4184272,
+          51.3197377
+        ]
+      },
+      "properties": {
+        "name": "Stötteritz",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/stoetteritz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49334,
+          51.37976
+        ]
+      },
+      "properties": {
+        "name": "Taucha, Stadtkirche zu St. Moritz",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/taucha-stadtkirche-zu-st-moritz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4023680,
+          51.3208015
+        ]
+      },
+      "properties": {
+        "name": "Thonberg",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/thonberg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4297718,
+          51.2757773
+        ]
+      },
+      "properties": {
+        "name": "Wachau (b. Markkleeberg)",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/wachau-b-markkleeberg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.31915,
+          51.37612
+        ]
+      },
+      "properties": {
+        "name": "Wahren",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/wahren"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.372934,
+          51.392317
+        ]
+      },
+      "properties": {
+        "name": "Wiederitzsch",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/wiederitzsch"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.40550,
+          51.23050
+        ]
+      },
+      "properties": {
+        "name": "Zehmen",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/zehmen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3496863,
+          51.2661170
+        ]
+      },
+      "properties": {
+        "name": "Zöbigker",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/zoebigker"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4523056,
+          51.3038668
+        ]
+      },
+      "properties": {
+        "name": "Zuckelhausen",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/zuckelhausen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4530110,
+          51.3256406
+        ]
+      },
+      "properties": {
+        "name": "Zweinaundorf",
+        "district": "Kirchenbezirk Leipzig",
+        "archive": "Ev.-Luth. Landeskirche Sachsens",
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/zweinaundorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.3393,
           51.007133
         ]
