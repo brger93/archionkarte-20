@@ -1,10 +1,13 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## [7.0.0] - 2026-12-26
+### Changed
+* make GOV church ID processing an optional parser argument
+
 ## [6.2.0] - 2026-12-22
 ### Added
-* *sachen_sorted* was extended by
- *Kirchenbezirk Leipzig*
+* *sachen_sorted* was extended by *Kirchenbezirk Leipzig*
 
 ## [6.1.0] - 2026-12-12
 ### Added
