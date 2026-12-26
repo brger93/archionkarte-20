@@ -102,11 +102,39 @@ def get_df(
     link_list: list,
     archive_name: str,
     district_name: str,
-    gov_id: list,
     lat: list,
     long: list,
 ) -> pd.DataFrame:
     """Create a DataFrame with parish properties."""
+    df = pd.DataFrame(archive_list)
+    df["district"] = district_name
+    df["archive"] = archive_name
+    df["path"] = pd.Series(link_list, index=df.index)
+    df["latitude"] = pd.Series(lat, index=df.index)
+    df["longitude"] = pd.Series(long, index=df.index)
+    df.columns = [
+        "name",
+        "district",
+        "archive",
+        "path",
+        "latitude",
+        "longitude",
+    ]
+    df.reset_index(drop=True)
+    logger.info("DataFrame was created.")
+    return df
+
+
+def get_df_gov(
+    archive_list: list,
+    link_list: list,
+    archive_name: str,
+    district_name: str,
+    gov_id: list,
+    lat: list,
+    long: list,
+) -> pd.DataFrame:
+    """Create a DataFrame with parish properties with gov."""
     df = pd.DataFrame(archive_list)
     df["district"] = district_name
     df["archive"] = archive_name
@@ -124,5 +152,5 @@ def get_df(
         "longitude",
     ]
     df.reset_index(drop=True)
-    logger.info("DataFrame was created.")
+    logger.info("DataFrame was created with gov.")
     return df

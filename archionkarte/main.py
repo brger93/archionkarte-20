@@ -1,9 +1,14 @@
 import argparse
 import logging
 
-from archionkarte.output import save_geojson, write_df_to_geojson
+from archionkarte.output import (
+    save_geojson,
+    write_df_to_geojson,
+    write_df_to_geojson_gov,
+)
 from archionkarte.preprocessing import (
     get_df,
+    get_df_gov,
     get_gov_id,
     get_long_and_lat,
     scrape_archion_content,
@@ -37,6 +42,11 @@ def main() -> None:
         help="Output path",
         required=True,
     )
+    parser.add_argument(
+        "--gov",
+        help="Enable GOV processing",
+        action="store_true",
+    )
     args = parser.parse_args()
 
     # Define URL
@@ -55,20 +65,33 @@ def main() -> None:
     lat, long = get_long_and_lat(archive_list)
 
     # Get GOV ID
-    gov = get_gov_id(archive_list)
+    if args.gov:
+        gov = get_gov_id(archive_list)
 
     # Get DataFrame
-    df = get_df(
-        archive_list,
-        link_list,
-        archive_name,
-        district_name,
-        gov,
-        lat,
-        long,
-    )
+    if args.gov:
+        df = get_df_gov(
+            archive_list,
+            link_list,
+            archive_name,
+            district_name,
+            gov,
+            lat,
+            long,
+        )
+    else:
+        df = get_df(
+            archive_list,
+            link_list,
+            archive_name,
+            district_name,
+            lat,
+            long,
+        )
 
     # Create GeoJSON
+    if args.gov:
+        geojson_archion = write_df_to_geojson_gov(df)
     geojson_archion = write_df_to_geojson(df)
 
     # Save to GeoJSON
