@@ -38,6 +38,9 @@ The following command-line arguments are expected:
 * `--district`: Name of district, e.g. "Kirchenkreis Elbe-Fläming"
 * `--path`: Output path for json file, e.g. "C:/Users/username/workspace/elbe-fläming.json"
 
+The following command-line argument is optional:
+* `--gov`: Enables GOV church ID processing (default: FALSE)
+
 > [!TIP]
 >If applicable, copy GeoJSON (district) into existing GeoJSON (archive) manually.
 
