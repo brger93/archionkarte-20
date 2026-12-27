@@ -133,8 +133,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-        ]
+        "coordinates": []
       },
       "properties": {
         "name": "Rodewisch",
@@ -2484,8 +2483,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.69771,
-          51.29214
+          12.386262,
+          51.337085
         ]
       },
       "properties": {
@@ -2500,15 +2499,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.449610,
-          51.153813
+          12.3785,
+          51.3403
         ]
       },
       "properties": {
         "name": "Leipzig, St. Nicolai",
         "district": "Kirchenbezirk Leipzig",
         "archive": "Ev.-Luth. Landeskirche Sachsens",
-        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/leipzig-st-nicolai"
+        "path": "/de/alle-archive/sachsen/landeskirchliches-archiv-der-evangelisch-lutherischen-landeskirche-sachsens/kirchenbezirk-leipzig/leipzig-st-nicolai",
+        "gov": "object_175071"
       }
     },
     {
@@ -2756,8 +2756,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.8316697,
-          51.1523497
+          12.380060,
+          51.431081
         ]
       },
       "properties": {
