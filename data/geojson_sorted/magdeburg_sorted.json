@@ -18438,6 +18438,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.9999,
+          51.3769
+        ]
+      },
+      "properties": {
+        "name": "Arenshausen",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/arenshausen",
+        "gov": "object_407624"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.030271,
+          51.280207
+        ]
+      },
+      "properties": {
+        "name": "Asbach (Asberg)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/asbach-asberg",
+        "gov": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.646666666667,
           51.108055555556
         ]
@@ -18518,6 +18552,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.7474611,
+          51.2029038
+        ]
+      },
+      "properties": {
+        "name": "Bornhagen (Friedenskirche)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/bornhagen-friedenskirche",
+        "gov": "object_161576"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.623361,
           51.187292
         ]
@@ -18559,6 +18610,23 @@
         "district": "Kirchenkreis Mühlhausen",
         "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
         "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/dachrieden-st-nicolai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.013530,
+          51.296234
+        ]
+      },
+      "properties": {
+        "name": "Dietzenrode (Bischof Nikolaus)",
+        "district": "Kirchenkreis Mühlhausen",
+        "archive": "Ev. Landeskirche in Mitteldeutschland - Magdeburg",
+        "path": "/de/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-muehlhausen/dietzenrode-bischof-nikolaus",
+        "gov": "DIEOD1JO51AH"
       }
     },
     {
