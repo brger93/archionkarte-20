@@ -15,12 +15,14 @@ from archionkarte.preprocessing import (
 )
 
 
-def main() -> None:
-    """Create and save GeoJSON based on user settings."""
-    # Logging Config
-    logging.basicConfig(level=logging.INFO)
+def _parse_args() -> argparse.Namespace:
+    """Parse the command line arguments.
 
-    # Parser Config
+    Returns:
+    argparse.Namespace
+        Object that holds the parsed arguments as attributes.
+
+    """
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--url",
@@ -47,7 +49,16 @@ def main() -> None:
         help="Enable GOV processing",
         action="store_true",
     )
-    args = parser.parse_args()
+    return parser.parse_args()
+
+
+def main() -> None:
+    """Create and save GeoJSON based on user settings."""
+    # Logging Config
+    logging.basicConfig(level=logging.INFO)
+
+    # Parser Config
+    args = _parse_args()
 
     # Define URL
     url = args.url
